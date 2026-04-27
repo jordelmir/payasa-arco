@@ -1,0 +1,35 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizard.settings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin
+/bin
+/gen
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+secret.properties
+tokens.json
+*.jks
+*.keystore
+google-services.json
+
+# Logs
+*.log

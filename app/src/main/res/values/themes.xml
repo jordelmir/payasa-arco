@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PayasaArco" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
