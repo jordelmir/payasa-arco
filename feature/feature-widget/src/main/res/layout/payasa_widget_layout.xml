@@ -19,8 +19,8 @@
         android:layout_marginStart="12dp"
         android:orientation="vertical">
 
-        < those text views would be here -->
-        <TextVew
+        <!-- Widget metadata -->
+        <TextView
             android:id="@+id/widget_title"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

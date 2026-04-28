@@ -9,7 +9,10 @@
 /.idea/navEditor.xml
 /.idea/assetWizard.settings.xml
 .DS_Store
-/build
+build/
+*.log
+*.txt
+.env
 /captures
 .externalNativeBuild
 .cxx

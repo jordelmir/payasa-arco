@@ -1,62 +1,55 @@
-# 🎪 PAYASA ARCO — El Portal Sonoro Neón
+# 🤡 Payasa Arco - Professional Music & Event Suite 🌈
 
-[![License](https://img.shields.io/badge/License-Proprietary-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://developer.android.com)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-purple.svg)](https://kotlinlang.org)
+[![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://developer.android.com/)
+[![Aesthetic](https://img.shields.io/badge/Aesthetic-Cyberpunk%20Rainbow-ff00ff.svg)](#)
 
-**Payasa Arco** no es solo un reproductor de música; es una declaración de intenciones estética y técnica. Diseñado para ofrecer una experiencia inmersiva neón, combina la potencia de **Media3/ExoPlayer** con una interfaz de usuario cyberpunk construida enteramente en **Jetpack Compose**.
-
----
-
-## 🚀 Características Maestro
-
-- **🌀 Matrix Rain Engine**: Fondo dinámico inspirado en Matrix con simbología de circo y notas musicales.
-- **📀 Vinyl Experience**: Animación de rotación de vinilo con extracción de colores dinámicos vía Palette API.
-- **🎤 Karaoke Sync**: Soporte nativo para archivos `.lrc` con scroll inteligente y resaltado de línea activa.
-- **🎚️ Pro Equalizer**: Motor de audio de 31 bandas con Bass Boost, Virtualizer y presets exclusivos "Payasa".
-- **📊 Payasa Insights**: Analítica avanzada de tus hábitos de escucha con mapas de calor y estadísticas detalladas.
-- **🤡 Modo Bestia**: Easter egg secreto que transforma la UI en un festín visual RGB (Toca 10 veces el icono).
+**Payasa Arco** is a world-class, professional-grade music player and event management ecosystem tailored specifically for professional children's entertainers. It combines a high-fidelity audio engine with a robust contract management system, all wrapped in a stunning futuristic cyberpunk rainbow aesthetic.
 
 ---
 
-## 🛠️ Arquitectura y Tecnologías
+## ✨ Features
 
-El proyecto sigue los principios de **Clean Architecture** con un enfoque híbrido **MVVM + MVI**:
+### 🎵 Audio Engine (World Class)
+- **Thematic Playback:** Interactive vinyl disc animation with rainbow glows and thematic elements.
+- **Smart Library:** Automatically categorizes your collection into Playlists, Favorites, Albums, and Artists.
+- **Professional Controls:** Precise shuffle, repeat, and equalizer integration.
+- **Queue Management:** Intuitive bottom-sheet queue viewer for seamless performance transitions.
+- **Splash Animation:** High-impact launch sequence using the official futuristic logo.
 
-- **Core**: Multi-módulo para máxima separación de intereses.
-- **Media**: Media3 Session Service para reproducción infalible en segundo plano.
-- **Database**: Room Persistence con migraciones automatizadas.
-- **DI**: Hilt para una inyección de dependencias robusta.
-- **Async**: Kotlin Coroutines & Flow (Unidirectional Data Flow).
-- **UI**: 100% Jetpack Compose con Design Tokens personalizados.
+### 📅 Event & Contract Management
+- **Professional Suite:** Manage your contracts like a top-tier professional.
+- **Status Tracking:** Track event progress (Pending, Confirmed, Completed, Cancelled).
+- **Financial Tracking:** Keep track of budgets and deposits for every show.
+- **Detailed Planning:** Store client contacts, location, date, time, and specific event details.
 
----
-
-## 📦 Instalación y Setup
-
-1.  **Clonar el repositorio**:
-    ```bash
-    git clone https://github.com/jordelmir/payasa-arco.git
-    ```
-2.  **Configurar Secretos**:
-    Renombra el archivo `.env.example` a `.env` y añade tus tokens de API (Last.fm, etc.).
-3.  **Compilar**:
-    Abre el proyecto en **Android Studio Ladybug** (o superior) y sincroniza con Gradle.
+### 🎨 Design Philosophy
+- **Cyberpunk Aesthetic:** Neon cyan, purple, and pink accents over deep void backgrounds.
+- **Beast Mode:** Enhanced visual overlays for high-energy performance moments.
+- **Matrix Integration:** Subtle digital rain and scan-line effects for a premium feel.
 
 ---
 
-## 🔒 Seguridad y Privacidad
+## 🚀 Installation
 
-- Todos los tokens y llaves de API están protegidos mediante `.gitignore` y cifrado en tiempo de compilación.
-- La aplicación respeta el **Scoped Storage** de Android para garantizar la privacidad de tus archivos de audio.
-- Sin telemetría intrusiva. Tus datos de escucha se quedan en tu dispositivo (Payasa Insights local).
-
----
-
-## 🎪 Contribución
-
-Este es un proyecto de nivel **Obra Maestra**. Si deseas contribuir, asegúrate de mantener el estándar de calidad y la estética neón. Los Pull Requests deben pasar todos los tests de arquitectura.
+1. Download the latest APK from the [Releases](https://github.com/jordelmir/payasa-arco/releases) section.
+2. Install it on your Android device (ensure "Unknown Sources" is enabled).
+3. Start managing your professional entertainment career with world-class tools.
 
 ---
 
-*Desarrollado con pasión por el equipo de Advanced Agentic Coding.*
+## 🛠 Tech Stack
+
+- **UI:** Jetpack Compose (100% Material 3)
+- **Architecture:** Clean Architecture + Multi-module (feature-based)
+- **Audio:** Android Media3 (ExoPlayer)
+- **Database:** Room (Local-first persistence)
+- **Dependency Injection:** Hilt
+- **Images:** Coil
+
+---
+
+## 🛡 License
+
+This project is part of the **Elysium Ecosystem**. All rights reserved.
+
+*Developed by Antigravity - Advanced Agentic Coding.*

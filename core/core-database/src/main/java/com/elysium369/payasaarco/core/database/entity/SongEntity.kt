@@ -13,6 +13,8 @@ data class SongEntity(
     val duration: Long,
     val path: String,
     val uri: String,
+    val albumId: Long,
+    val artistId: Long,
     val size: Long,
     val dateAdded: Long,
     val dateModified: Long,
